@@ -205,6 +205,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;heigh
 #guide{left:0}
 #count{color:#fff;font-weight:700}
 #count small{font-size:18px;color:var(--fg);margin-top:8px}
+#backTop{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));left:12px;height:44px;padding:0 16px;font:600 17px/1 var(--ui,sans-serif);color:#fff;background:rgba(11,16,18,.85);border:1px solid #55696e;border-radius:4px;z-index:5}
 #bar{background:#0b1012;border-top:2px solid var(--fg);gap:10px}
 .step{display:grid;grid-template-columns:44px 1fr 44px;gap:0;padding:6px;border-radius:6px;border:1px solid var(--line);align-items:center}
 .step span{grid-column:1/-1;font-size:15px;color:var(--muted);padding:0 0 2px 2px}
@@ -281,6 +282,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;heigh
     <div id="count" hidden></div>
   </div>
   <div id="bar" hidden>
+    <button id="backTop" onclick="document.getElementById('back').click()">‹ Voltar</button>
     <div class="steppers">
       <div class="step"><span>Tamanho da letra</span><button data-fs="-4" aria-label="Diminuir letra">−</button><b id="fsv2">44</b><button data-fs="4" aria-label="Aumentar letra">+</button></div>
       <div class="step"><span>Velocidade</span><button data-sp="-1" aria-label="Diminuir velocidade">−</button><b id="spv2">4</b><button data-sp="1" aria-label="Aumentar velocidade">+</button></div>
